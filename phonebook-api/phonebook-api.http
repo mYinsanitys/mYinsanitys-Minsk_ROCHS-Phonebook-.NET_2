@@ -1,0 +1,6 @@
+@phonebook_api_HostAddress = http://localhost:5172
+
+GET {{phonebook_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

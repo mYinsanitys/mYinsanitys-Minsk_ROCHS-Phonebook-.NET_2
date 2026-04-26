@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f6f8;
+}
+
+/* layout */
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.layout-content {
+  flex: 1;
+}
+
+/* header */
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo {
+  cursor: pointer;
+}
+
+.header-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: #08060d;
+}
+
+.user-info {
+  margin: 0 10px;
+}
+
+/* footer */
+.footer {
+  background: #1976d2;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* page */
+.page-container {
+  margin-top: 30px;
+}
+
+.title {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* search */
+.search-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* list */
+.contact-list {
+  border-radius: 10px;
+}
+
+.contact-item {
+  cursor: pointer;
+}
+
+.contact-item:hover {
+  background: #eef3ff;
+}
+
+.contact-actions {
+  display: flex;
+  gap: 5px;
+}
+
+/* drawer */
+.drawer {
+  padding: 20px;
+}
+
+.contact-details {
+  margin-top: 15px;
+}
+
+.phone-item {
+  padding: 5px 0;
+}
+
+.form-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.contact-list{
+  overflow: scroll;
+  max-height: 700px;
+}
+
+
+
+
+
+
+
+
+

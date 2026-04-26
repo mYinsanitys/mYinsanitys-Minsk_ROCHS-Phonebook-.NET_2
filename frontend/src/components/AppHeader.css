@@ -1,0 +1,38 @@
+.app-header {
+    background: #1976d2;
+}
+
+.header-toolbar {
+    display: flex;
+    align-items: center;
+    height: 70px;
+}
+
+/* Логотип слева */
+.header-logo {
+    font-weight: 700;
+    cursor: pointer;
+    min-width: 150px;
+}
+
+/* Центр — кнопки */
+.header-center {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+    gap: 10px;
+}
+
+/* Правая часть */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 220px;
+    justify-content: flex-end;
+}
+
+.user-info {
+    font-size: 14px;
+    white-space: nowrap;
+}
